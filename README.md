@@ -1,6 +1,6 @@
 # 📈 Historical Stock Price Downloader (NSE)
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME/blob/main/Stock_Price_Downloader.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vrinda-sekhsaria/stock-price-downloader/blob/main/Stock_Price_Downloader.ipynb)
 
 A Google Colab tool that downloads **Adjusted Close** prices for any list of stocks from Yahoo Finance and saves them to one clean CSV file. You enter everything through a simple form, so no code changes are needed.
 
